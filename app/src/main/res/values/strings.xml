@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Building Tracker</string>
+    <string name="app_title">Building Tracker</string>
+    <string name="initial_count">Buildings: 0</string>
+    <string name="add_building">Add Building</string>
+    <string name="reset">Reset</string>
+</resources>
